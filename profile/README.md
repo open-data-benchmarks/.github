@@ -77,3 +77,10 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 
 - Published across the **Official MCP Registry** (`io.github.open-data-benchmarks/*`), **PyPI**, **npm**, **Glama**, and **LobeHub MCP**.
 - [**Get Pay-as-You-Go API Key ($0/mo floor)**](https://everyinfra.com/en/pricing?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key) · [**Xiaohongshu API**](https://everyinfra.com/en/xiaohongshu-api?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key) · [**agents.md**](https://everyinfra.com/agents.md?ref=d2-orgprofile-a-b1) · [**Benchmark Index**](https://everyinfra.com/?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=d2&utm_campaign=d2-orgprofile-b1).
+
+<!-- g1-wave8-mcp-guides -->
+## Remote MCP & AI Agent Integration Guides
+
+- [Gemini Helium Remote MCP & Parallel Data Tools](https://everyinfra.com/en/blog/gemini-helium-remote-mcp-parallel-data-tools?ref=d2-orgprofile-w8-b1)
+- [GPT Live 1.2 Voice & Video Agent Social Data Guide](https://everyinfra.com/en/blog/gpt-live-1-2-voice-video-agent-social-data?ref=d2-orgprofile-w8-b1)
+- [PydanticAI + EveryInfra MCP Integration Guide](https://everyinfra.com/en/blog/pydanticai-everyinfra-mcp-guide?ref=d2-orgprofile-w8-b1)
