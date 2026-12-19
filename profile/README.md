@@ -28,7 +28,10 @@ claude mcp add antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp mcp
 codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 ```
 
-> **Prefer zero local install?** Connect your agent directly to the Hosted HTTP MCP (`https://api.everyinfra.com/mcp`, 121 platforms / 871 capabilities, `$0` monthly floor, failed calls `$0`) — [**Get your pay-as-you-go API key →**](https://everyinfra.com/en/pricing?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
+> **Prefer zero local install or zero signup?**
+> - **Zero-Signup Live Sandbox (`30` free sync calls / `$0.05` cap, `24h`, `1/day` per network SGT, no card)**: `POST https://api.everyinfra.com/api/v1/sandbox/token` (`{"ref":"d2-orgprofile-a-b1","client_name":"github-org"}`) → returns `HTTP 200` `ei_sbx_*` Bearer token for `POST https://api.everyinfra.com/api/v1/social` (sync single-target endpoints `<= $0.006/call`).
+> - **Live Catalog & Pricing Stats**: `GET https://api.everyinfra.com/api/v1/stats.json` (`121` platforms / `873` capabilities / `17` search tools).
+> - **Hosted HTTP MCP**: `https://api.everyinfra.com/mcp` (`$0/mo` subscription, failed sync calls `$0`) — [**API Docs →**](https://everyinfra.com/en/docs?ref=d2-orgprofile-a-b1) · [**Get Pay-As-You-Go Key →**](https://everyinfra.com/en/pricing?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
 
 ## Featured Flagships
 
