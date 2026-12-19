@@ -1,0 +1,76 @@
+# Open Data Benchmarks — Neutral Scraping Diagnostics, GEO Auditors & MCP Tools
+
+[![Get API Key ($0/mo Floor · Pay as You Go)](https://img.shields.io/badge/Get_API_Key-%240%2Fmo_%C2%B7_Failed_Calls_%240-2EA043?style=for-the-badge)](https://everyinfra.com/en/pricing?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
+[![Xiaohongshu / RedNote Structured API](https://img.shields.io/badge/Xiaohongshu_API-Structured_%C2%B7_No_Token_Breakage-FF2442?style=for-the-badge)](https://everyinfra.com/en/xiaohongshu-api?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key)
+[![6-Engine AI Visibility Audit](https://img.shields.io/badge/AI_Visibility_Audit-%240.05_vs_%240.195-38BDF8?style=for-the-badge)](https://everyinfra.com/en/ai-answers-api?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-aivis-key)
+
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0)** — 121 platforms / 871 capabilities via unified REST & Hosted HTTP MCP.
+
+Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and **Agent Skills (`npx skills add`)** for developers and AI agents auditing AI visibility, debugging Xiaohongshu / TikTok / Instagram / SERP API errors, and comparing scraping API unit economics in **USD**.
+
+- **100% Free & MIT Licensed** — runs locally via `uvx`, `npx`, or `npx skills add` with zero runtime dependencies.
+- **Zero Credential Collection** — offline diagnostics never read, store, or transmit your API keys or cookies.
+- **Zero Ads on Healthy Responses** — clean `HTTP 200` / healthy SLA runs emit zero promotional or remediation fields.
+- **Glama Grade-A & CI Verified** — every live repo runs automated Node 20 + Python 3.12 + MCP stdio JSON-RPC CI with `readOnlyHint: true`, `SECURITY.md`, and non-root `USER node` Dockerfiles.
+
+## Quick Start (MCP Server · Agent Skill · Hosted HTTP MCP)
+
+```bash
+# 1. Featured Flagship: 6-Engine AI Visibility & GEO Audit (PyPI / uvx + Agent Skill)
+claude mcp add ai-visibility-geo-audit -- uvx ai-visibility-geo-audit mcp
+npx skills add open-data-benchmarks/ai-visibility-geo-audit
+
+# 2. Xiaohongshu / RedNote URL & xsec_token Debugger (npm / npx or uvx)
+claude mcp add xhs-debugger -- npx -y xhs-url-debugger-cli mcp
+
+# 3. Anti-Bot & Apify TCO Auditors
+claude mcp add antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp mcp
+codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
+```
+
+> **Prefer zero local install?** Connect your agent directly to the Hosted HTTP MCP (`https://api.everyinfra.com/mcp`, 121 platforms / 871 capabilities, `$0` monthly floor, failed calls `$0`) — [**Get your pay-as-you-go API key →**](https://everyinfra.com/en/pricing?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
+
+## Featured Flagships
+
+| Tool | Purpose | Quick Test |
+|---|---|---|
+| [`ai-visibility-geo-audit`](https://github.com/open-data-benchmarks/ai-visibility-geo-audit) | Open-source 6-engine GEO / AI Visibility audit MCP, CLI & Agent `SKILL.md` (**`$0.05` vs `$0.195`** on Glasser.ai = **3.9× cheaper**; 30×6 = `$0.225`; `Named vs Named First`, Citation URL Leaderboard & Free Top-3 Outreach Hit List) | `uvx ai-visibility-geo-audit mcp` · `npx skills add open-data-benchmarks/ai-visibility-geo-audit` |
+| [`xhs-url-debugger-cli`](https://github.com/open-data-benchmarks/xhs-url-debugger-cli) | Parse Xiaohongshu / RedNote links, validate `xsec_token`, decode 24-char ObjectId timestamps & debug `461`/`406` · [**Xiaohongshu API Docs →**](https://everyinfra.com/en/xiaohongshu-api?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key) | `npx -y xhs-url-debugger-cli mcp` |
+
+## Live MCP Server & CLI Matrix (10 Live Repos · 5-Language Docs · Green CI)
+
+### Anti-Bot & Rate-Limit Diagnostics
+
+| Tool | Purpose | Quick Test |
+|---|---|---|
+| [`scraper-antibot-diagnose-mcp`](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp) | Diagnose HTTP 403/429 blocks, Cloudflare Turnstile, DataDome, PerimeterX, Akamai, AWS WAF & TLS/JA3 mismatches | `npx -y scraper-antibot-diagnose-mcp mcp` |
+| [`rapidapi-fallback-mcp`](https://github.com/open-data-benchmarks/rapidapi-fallback-mcp) | Diagnose RapidAPI 429 quota lockouts & 502/504 timeouts and emit drop-in failover wrappers | `npx -y rapidapi-fallback-mcp mcp` |
+
+### Social Media & Platform Debuggers
+
+| Tool | Purpose | Quick Test |
+|---|---|---|
+| [`xhs-url-debugger-cli`](https://github.com/open-data-benchmarks/xhs-url-debugger-cli) | Parse Xiaohongshu / RedNote links, validate `xsec_token`, decode 24-char ObjectId timestamps & debug 461/406 | `npx -y xhs-url-debugger-cli mcp` |
+| [`instagram-endpoint-probe`](https://github.com/open-data-benchmarks/instagram-endpoint-probe) | Parse handles/reels/hashtags, diagnose 401/429/`checkpoint_required`/Graph `OAuthException` & compare USD costs | `npx -y instagram-endpoint-probe mcp` |
+| [`tiktok-rate-limit-tester`](https://github.com/open-data-benchmarks/tiktok-rate-limit-tester) | Decode 19-digit TikTok Snowflake timestamps, diagnose 429/2483/`X-Bogus`/`msToken` & inspect rate-limit headers | `npx -y tiktok-rate-limit-tester mcp` |
+| [`tikhub-dropin-adapter`](https://github.com/open-data-benchmarks/tikhub-dropin-adapter) | Diagnose TikHub 429/timeout/routing drops & translate Douyin/TikTok/Xiaohongshu/IG calls offline | `npx -y tikhub-dropin-adapter mcp` |
+
+### Competitor Migrators & Monthly USD TCO Auditors
+
+| Tool | Purpose | Quick Test |
+|---|---|---|
+| [`apify-to-everyinfra-migrator`](https://github.com/open-data-benchmarks/apify-to-everyinfra-migrator) | Parse Apify Actor SDK/REST calls, map 20+ actors, audit monthly CU USD spend & emit Python/Node/cURL code | `npx -y apify-to-everyinfra-migrator mcp` |
+| [`serpapi-cost-auditor-cli`](https://github.com/open-data-benchmarks/serpapi-cost-auditor-cli) | Audit SerpApi monthly USD tiers, map 12+ SERP engines & emit Python/Node/cURL snippets | `npx -y serpapi-cost-auditor-cli mcp` |
+| [`brightdata-format-converter`](https://github.com/open-data-benchmarks/brightdata-format-converter) | Convert Bright Data Datasets v3 & Web Unlocker calls, map 18 `gd_*` dataset IDs & audit monthly commitment USD | `npx -y brightdata-format-converter mcp` |
+
+## Scheduled Rollout (Prebuilt & Verified, Publishing Next)
+
+- **All-in-One Agent Skills Pack**: `skills` (`npx skills add open-data-benchmarks/skills --all` — 5 bundled skills + Hosted HTTP MCP)
+- **SLA & Crawler Migrators**: `social-api-health-checker-mcp`, `firecrawl-to-everyinfra-migrator`, `scrapingbee-error-migrator-mcp`, `justoneapi-to-everyinfra-migrator`
+- **All-Platform Video-to-Transcript**: `universal-video-transcript-mcp`, `youtube-transcript-api-cloud-migrator`
+- **Vertical High-CPC Debuggers**: `linkedin-profile-api-debugger`, `amazon-scraper-api-migrator`, `google-maps-places-cost-auditor`
+
+## Open Benchmarks & Machine-Readable Docs
+
+- Published across the **Official MCP Registry** (`io.github.open-data-benchmarks/*`), **PyPI**, **npm**, **Glama**, and **LobeHub MCP**.
+- [**Get Pay-as-You-Go API Key ($0/mo floor)**](https://everyinfra.com/en/pricing?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key) · [**Xiaohongshu API**](https://everyinfra.com/en/xiaohongshu-api?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key) · [**agents.md**](https://everyinfra.com/agents.md?ref=d2-orgprofile-a-b1) · [**Benchmark Index**](https://everyinfra.com/?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=d2&utm_campaign=d2-orgprofile-b1).
