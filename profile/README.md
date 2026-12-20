@@ -105,3 +105,9 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 ## Try in Browser Without Signup (Free Online Transcript Tools)
 
 - [Free YouTube Transcript Extractor](https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-orgprofile-ft-b1) · [Free TikTok Transcript Extractor](https://everyinfra.com/en/free-tools/tiktok-transcript?ref=d2-orgprofile-ft-b1) · [Free Douyin Transcript Extractor](https://everyinfra.com/en/free-tools/douyin-transcript?ref=d2-orgprofile-ft-b1)
+
+## Interactive Browser Spaces (Hugging Face)
+
+- [YouTube & TikTok Transcript Debugger](https://huggingface.co/spaces/odb-curator/youtube-tiktok-transcript-debugger) — Diagnose cloud IP bans and generate drop-in transcript API / MCP configs.
+- [Xiaohongshu & Pinduoduo API Playground](https://huggingface.co/spaces/odb-curator/xiaohongshu-pinduoduo-api-playground) — Inspect `xsec_token`, HTTP 461 errors, and all 21 XHS / 15 PDD sync endpoints.
+- [Scraping API TCO & Cost Calculator](https://huggingface.co/spaces/odb-curator/scraping-api-tco-latency-bench) — Interactive monthly USD cost breakdown vs proxy pools & compute-unit scrapers.
