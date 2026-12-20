@@ -95,3 +95,8 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 - [Xiaohongshu Competitor Tracking & User Posts API](https://everyinfra.com/en/blog/xiaohongshu-competitor-tracking-user-posts-api?ref=d2-orgprofile-xhs-b1)
 - [Xiaohongshu E-Commerce Product Search & Reviews API](https://everyinfra.com/en/blog/xiaohongshu-ecommerce-product-search-reviews-api?ref=d2-orgprofile-xhs-b1)
 - [Xiaohongshu API Providers & Pricing Comparison](https://everyinfra.com/en/blog/xiaohongshu-api-providers-comparison?ref=d2-orgprofile-xhs-b1)
+
+<!-- live-1220-skills-yt -->
+### Newly Launched (`2026-12-20`)
+- **[`skills`](https://github.com/open-data-benchmarks/skills)** — 6-in-1 Agent Skills Pack (`npx skills add open-data-benchmarks/skills --all`, incl. `xiaohongshu-rednote-research`, `ai-visibility-geo-audit`, `social-data-collection`, `scraper-error-diagnostics`, `api-pricing-tco-auditor`, `hosted-mcp-setup`)
+- **[`youtube-transcript-api-cloud-migrator`](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator)** — 1-line `CloudYouTubeTranscriptApi(auto_sandbox=True)` fixing `IpBlocked`/`429` on AWS/GCP/Vercel/Docker (`$0.56/1K` + `$2.50/1,000 min` long-video ASR)
