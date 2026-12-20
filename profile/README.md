@@ -100,3 +100,8 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 ### Newly Launched (`2026-12-20`)
 - **[`skills`](https://github.com/open-data-benchmarks/skills)** — 6-in-1 Agent Skills Pack (`npx skills add open-data-benchmarks/skills --all`, incl. `xiaohongshu-rednote-research`, `ai-visibility-geo-audit`, `social-data-collection`, `scraper-error-diagnostics`, `api-pricing-tco-auditor`, `hosted-mcp-setup`)
 - **[`youtube-transcript-api-cloud-migrator`](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator)** — 1-line `CloudYouTubeTranscriptApi(auto_sandbox=True)` fixing `IpBlocked`/`429` on AWS/GCP/Vercel/Docker (`$0.56/1K` + `$2.50/1,000 min` long-video ASR)
+
+<!-- free-browser-transcript-tools -->
+## Try in Browser Without Signup (Free Online Transcript Tools)
+
+- [Free YouTube Transcript Extractor](https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-orgprofile-ft-b1) · [Free TikTok Transcript Extractor](https://everyinfra.com/en/free-tools/tiktok-transcript?ref=d2-orgprofile-ft-b1) · [Free Douyin Transcript Extractor](https://everyinfra.com/en/free-tools/douyin-transcript?ref=d2-orgprofile-ft-b1)
