@@ -1,6 +1,6 @@
 # Open Data Benchmarks — Neutral Scraping Diagnostics, GEO Auditors & MCP Tools
 
-[![Get API Key ($0/mo Floor · Pay as You Go)](https://img.shields.io/badge/Get_API_Key-%240%2Fmo_%C2%B7_Failed_Calls_%240-2EA043?style=for-the-badge)](https://everyinfra.com/en/pricing?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
+[![Get API Key ($0/mo Floor · Pay as You Go)](https://img.shields.io/badge/Get_API_Key-%240%2Fmo_%C2%B7_Failed_Calls_%240-2EA043?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-app-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
 [![Xiaohongshu / RedNote Structured API](https://img.shields.io/badge/Xiaohongshu_API-Structured_%C2%B7_No_Token_Breakage-FF2442?style=for-the-badge)](https://everyinfra.com/en/xiaohongshu-api?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key)
 [![6-Engine AI Visibility Audit](https://img.shields.io/badge/AI_Visibility_Audit-%240.05_vs_%240.195-38BDF8?style=for-the-badge)](https://everyinfra.com/en/ai-answers-api?ref=d2-orgprofile-a-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-aivis-key)
 
