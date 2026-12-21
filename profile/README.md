@@ -1,6 +1,6 @@
 # Open Data Benchmarks — Neutral Scraping Diagnostics, GEO Auditors & MCP Tools
 
-[![Get API Key ($0/mo Floor · Pay as You Go)](https://img.shields.io/badge/Get_API_Key-%240%2Fmo_%C2%B7_Failed_Calls_%240-2EA043?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-app-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
+[![Get API Key ($0/mo Floor · Pay as You Go)](https://img.shields.io/badge/Get_API_Key-%240%2Fmo_%C2%B7_Pay_As_You_Go-2EA043?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-app-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
 [![Xiaohongshu / RedNote Structured API](https://img.shields.io/badge/Xiaohongshu_API-Structured_%C2%B7_No_Token_Breakage-FF2442?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-xhs-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key)
 [![6-Engine AI Visibility Audit](https://img.shields.io/badge/AI_Visibility_Audit-%240.05_vs_%240.195-38BDF8?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-aivis-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-aivis-key)
 
@@ -20,6 +20,16 @@ Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and *
 | [**`read-any`**](https://github.com/open-data-benchmarks/read-any) | Turn any public URL, RSS feed, ArXiv paper, or GitHub repo into clean agent-ready Markdown (`-51%` to `-94%` tokens vs raw HTML; optional `--cloud` bypass for anti-bot/social URLs via [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)) | `uvx read-any https://news.ycombinator.com` | `npx skills add open-data-benchmarks/read-any` (**5 skills**) |
 | [**`mcpslim`**](https://github.com/open-data-benchmarks/mcpslim) | Transparent stdio MCP proxy that slims `tools/list` schemas & bloated JSON tool outputs (`-55%` to `-95%` MCP tokens in Claude Code / Cursor; sponsored by [EveryInfra](https://everyinfra.com/app?ref=d2-mag-mcpslim-b1)) | `uvx mcpslim-proxy -- <your-mcp-cmd>` | `npx skills add open-data-benchmarks/mcpslim` (**3 skills**) |
 
+
+## Free Hosted Remote MCP Endpoints (`$0/mo` · 11/11 Verified on MCPCheckup)
+
+Connect directly via Streamable HTTP MCP with zero local installation:
+- `https://mcp.bestdataapi.com/read-any` — Public URL / YouTube / Reddit / GitHub / ArXiv → clean Markdown
+- `https://mcpslim.bestdataapi.com/mcp` — MCP `tools/list` schema & payload token slimmer (`-55%` to `-95%`)
+- `https://scrapecheck.bestdataapi.com/mcp` — Offline anti-bot / 403 / 429 / Google page-3 / SerpApi 503 triage
+- `https://tube2md.bestdataapi.com/mcp` — Video transcript / metadata formatter
+- `https://docs2skill.bestdataapi.com/mcp` — Docs-to-`SKILL.md` compiler
+
 ## Quick Start (MCP Server · Agent Skill · Hosted HTTP MCP)
 
 ```bash
@@ -37,8 +47,8 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 
 > **Prefer zero local install or zero signup?**
 > - **Zero-Signup Live Sandbox (`30` free sync calls / `$0.05` cap, `24h`, `1/day` per network SGT, no card)**: `POST https://api.everyinfra.com/api/v1/sandbox/token` (`{"ref":"d2-orgprofile-a-b1","client_name":"github-org"}`) → returns `HTTP 200` `ei_sbx_*` Bearer token for `POST https://api.everyinfra.com/api/v1/social` (sync single-target endpoints `<= $0.006/call`).
-> - **Live Catalog & Pricing Stats**: `GET https://api.everyinfra.com/api/v1/stats.json` (`126` platforms / `954` endpoints / `17` search tools).
-> - **Hosted HTTP MCP**: `https://api.everyinfra.com/mcp` (`$0/mo` subscription, failed sync calls `$0`) — [**API Docs →**](https://everyinfra.com/en/docs?ref=d2-orgprofile-a-b1) · [**Get Pay-As-You-Go Key →**](https://everyinfra.com/app?ref=d2-orgprofile-app-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
+> - **Live Catalog & Pricing Stats**: `GET https://api.everyinfra.com/api/v1/stats.json` (`138` platforms / `1,142` capabilities / `17` search tools).
+> - **Hosted HTTP MCP**: `https://api.everyinfra.com/mcp` (`$0/mo` subscription, per-key spend caps & transparent pay-as-you-go) — [**API Docs →**](https://everyinfra.com/en/docs?ref=d2-orgprofile-a-b1) · [**Get Pay-As-You-Go Key →**](https://everyinfra.com/app?ref=d2-orgprofile-app-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
 
 ## Featured Flagships
 
@@ -47,7 +57,7 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 | [`ai-visibility-geo-audit`](https://github.com/open-data-benchmarks/ai-visibility-geo-audit) | Open-source 6-engine GEO / AI Visibility audit MCP, CLI & Agent `SKILL.md` (**`$0.05` vs `$0.195`** on Glasser.ai = **3.9× cheaper**; 30×6 = `$0.225`; `Named vs Named First`, Citation URL Leaderboard & Free Top-3 Outreach Hit List) | `uvx ai-visibility-geo-audit mcp` · `npx skills add open-data-benchmarks/ai-visibility-geo-audit` |
 | [`xhs-url-debugger-cli`](https://github.com/open-data-benchmarks/xhs-url-debugger-cli) | Parse Xiaohongshu / RedNote links, validate `xsec_token`, decode 24-char ObjectId timestamps & debug `461`/`406` · [**Xiaohongshu API Docs →**](https://everyinfra.com/app?ref=d2-orgprofile-xhs-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key) | `npx -y xhs-url-debugger-cli mcp` |
 
-## Live MCP Server & CLI Matrix (10 Live Repos · 5-Language Docs · Green CI)
+## Live MCP Server & CLI Matrix (14 Live Repos · 12-in-1 Skills · 5-Language Docs · Green CI)
 
 ### Anti-Bot & Rate-Limit Diagnostics
 
