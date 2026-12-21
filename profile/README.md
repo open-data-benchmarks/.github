@@ -19,6 +19,8 @@ Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and *
 | --- | --- | --- | --- |
 | [**`read-any`**](https://github.com/open-data-benchmarks/read-any) | Turn any public URL, RSS feed, ArXiv paper, or GitHub repo into clean agent-ready Markdown (`-51%` to `-94%` tokens vs raw HTML; optional `--cloud` bypass for anti-bot/social URLs via [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)) | `uvx read-any https://news.ycombinator.com` | `npx skills add open-data-benchmarks/read-any` (**5 skills**) |
 | [**`mcpslim`**](https://github.com/open-data-benchmarks/mcpslim) | Transparent stdio MCP proxy that slims `tools/list` schemas & bloated JSON tool outputs (`-55%` to `-95%` MCP tokens in Claude Code / Cursor; sponsored by [EveryInfra](https://everyinfra.com/app?ref=d2-mag-mcpslim-b1)) | `uvx mcpslim-proxy -- <your-mcp-cmd>` | `npx skills add open-data-benchmarks/mcpslim` (**3 skills**) |
+| [**`skills`**](https://github.com/open-data-benchmarks/skills) | **12-in-1 Agent Skills Pack** (TwitterAPI.io/kaitoeasyapi 410, Google CSE 2027, Grade-A SSR & 3-col GEO, `llms.txt` 404, Voyager/GPT-Ada MCP, Telegram, Xiaohongshu, Anti-Bot & TCO) | `npx skills add open-data-benchmarks/skills --all` | `npx skills add open-data-benchmarks/skills` (**12 skills**) |
+| [**`youtube-transcript-api-cloud-migrator`**](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator) | Drop-in `CloudYouTubeTranscriptApi` fixing `IpBlocked`/`429` on AWS/GCP/Vercel/Docker (`$0.56/1K`, zero-signup sandbox built in) | `uvx youtube-transcript-api-cloud-migrator mcp` | `npx skills add open-data-benchmarks/youtube-transcript-api-cloud-migrator` (**1 skill**) |
 
 
 ## Free Hosted Remote MCP Endpoints (`$0/mo` · 11/11 Verified on MCPCheckup)
@@ -85,9 +87,9 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 
 ## Scheduled Rollout (Prebuilt & Verified, Publishing Next)
 
-- **All-in-One Agent Skills Pack**: `skills` (`npx skills add open-data-benchmarks/skills --all` — 5 bundled skills + Hosted HTTP MCP)
+- **Free Zero-Key Magnet Queue (25+ prebuilt repos / 120+ Skills)**: `cdp-social-cli`, `voc-radar`, `firecrawl-v1-shim`, `tokslim`, `scrapecheck`, `tube2md`, `cseshift`, `extshift`, `x410fix`, `mdready`, `llmslint`, `openxkit`, `ssraudit`
 - **SLA & Crawler Migrators**: `social-api-health-checker-mcp`, `firecrawl-to-everyinfra-migrator`, `scrapingbee-error-migrator-mcp`, `justoneapi-to-everyinfra-migrator`
-- **All-Platform Video-to-Transcript**: `universal-video-transcript-mcp`, `youtube-transcript-api-cloud-migrator`
+- **Single-Platform Video Transcript MCPs**: `tiktok-video-transcript-mcp`, `bilibili-subtitle-transcript-mcp`, `douyin-video-transcript-mcp`
 - **Vertical High-CPC Debuggers**: `linkedin-profile-api-debugger`, `amazon-scraper-api-migrator`, `google-maps-places-cost-auditor`
 
 ## Open Benchmarks & Machine-Readable Docs
@@ -115,7 +117,7 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 
 <!-- live-1220-skills-yt -->
 ### Newly Launched (`2026-12-20`)
-- **[`skills`](https://github.com/open-data-benchmarks/skills)** — 6-in-1 Agent Skills Pack (`npx skills add open-data-benchmarks/skills --all`, incl. `xiaohongshu-rednote-research`, `ai-visibility-geo-audit`, `social-data-collection`, `scraper-error-diagnostics`, `api-pricing-tco-auditor`, `hosted-mcp-setup`)
+- **[`skills`](https://github.com/open-data-benchmarks/skills)** — 12-in-1 Agent Skills Pack (`npx skills add open-data-benchmarks/skills --all`, incl. `ssr-geo-3col-audit`, `llms-txt-markdown-readiness`, `twitterapi-io-410-migration`, `agentic-coding-live-data-mcp`, `google-cse-2027-migration`, `telegram-channel-analytics`, `xiaohongshu-rednote-research`, `ai-visibility-geo-audit`, `social-data-collection`, `scraper-error-diagnostics`, `api-pricing-tco-auditor`, `hosted-mcp-setup`)
 - **[`youtube-transcript-api-cloud-migrator`](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator)** — 1-line `CloudYouTubeTranscriptApi(auto_sandbox=True)` fixing `IpBlocked`/`429` on AWS/GCP/Vercel/Docker (`$0.56/1K` + `$2.50/1,000 min` long-video ASR)
 
 <!-- free-browser-transcript-tools -->
