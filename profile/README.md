@@ -13,6 +13,13 @@ Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and *
 - **Zero Ads on Healthy Responses** — clean `HTTP 200` / healthy SLA runs emit zero promotional or remediation fields.
 - **Glama Grade-A & CI Verified** — every live repo runs automated Node 20 + Python 3.12 + MCP stdio JSON-RPC CI with `readOnlyHint: true`, `SECURITY.md`, and non-root `USER node` Dockerfiles.
 
+## Flagship 100% Free Zero-Key Agent Tools (No API Key Required)
+
+| Tool | What It Solves | Quick Start | Agent Skills (`skills.sh`) |
+| --- | --- | --- | --- |
+| [**`read-any`**](https://github.com/open-data-benchmarks/read-any) | Turn any public URL, RSS feed, ArXiv paper, or GitHub repo into clean agent-ready Markdown (`-51%` to `-94%` tokens vs raw HTML; optional `--cloud` bypass for anti-bot/social URLs via [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)) | `uvx read-any https://news.ycombinator.com` | `npx skills add open-data-benchmarks/read-any` (**5 skills**) |
+| [**`mcpslim`**](https://github.com/open-data-benchmarks/mcpslim) | Transparent stdio MCP proxy that slims `tools/list` schemas & bloated JSON tool outputs (`-55%` to `-95%` MCP tokens in Claude Code / Cursor; sponsored by [EveryInfra](https://everyinfra.com/app?ref=d2-mag-mcpslim-b1)) | `uvx mcpslim-proxy -- <your-mcp-cmd>` | `npx skills add open-data-benchmarks/mcpslim` (**3 skills**) |
+
 ## Quick Start (MCP Server · Agent Skill · Hosted HTTP MCP)
 
 ```bash
