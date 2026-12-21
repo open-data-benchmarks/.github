@@ -4,7 +4,7 @@
 [![Xiaohongshu / RedNote Structured API](https://img.shields.io/badge/Xiaohongshu_API-Structured_%C2%B7_No_Token_Breakage-FF2442?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-xhs-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key)
 [![6-Engine AI Visibility Audit](https://img.shields.io/badge/AI_Visibility_Audit-%240.05_vs_%240.195-38BDF8?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-aivis-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-aivis-key)
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0)** — 126 platforms / 954 endpoints via unified REST & Hosted HTTP MCP.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — 138 platforms / 1,134 capabilities via unified REST & Hosted HTTP MCP.
 
 Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and **Agent Skills (`npx skills add`)** for developers and AI agents auditing AI visibility, debugging Xiaohongshu / TikTok / Instagram / SERP API errors, and comparing scraping API unit economics in **USD**.
 
