@@ -4,11 +4,11 @@
 [![Xiaohongshu / RedNote Structured API](https://img.shields.io/badge/Xiaohongshu_API-Structured_%C2%B7_No_Token_Breakage-FF2442?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-xhs-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key)
 [![6-Engine AI Visibility Audit](https://img.shields.io/badge/AI_Visibility_Audit-%240.05_vs_%240.195-38BDF8?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-aivis-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-aivis-key)
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — 138 platforms / 1,142 capabilities via unified REST & Hosted HTTP MCP.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — 139 platforms / 1,151 capabilities via unified REST & Hosted HTTP MCP.
 
 Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and **Agent Skills (`npx skills add`)** for developers and AI agents auditing AI visibility, debugging Xiaohongshu / TikTok / Instagram / SERP API errors, and comparing scraping API unit economics in **USD**.
 
-- **Supply-Chain Verified (Zero Local Binaries · Zero Bundled `node_modules` · Zero Auto-Run Install Scripts)** — 100% plain auditable Markdown/stdlib source + **18 Live Packs verified by Agensi 8-point security scan**.
+- **Supply-Chain Verified (Zero Local Binaries · Zero Bundled `node_modules` · Zero Auto-Run Install Scripts)** — 100% plain auditable Markdown/stdlib source + **21 Live Packs verified by Agensi 8-point security scan**.
 - **100% Free & MIT Licensed** — runs locally via `uvx`, `npx`, or `npx skills add` with zero runtime dependencies.
 - **Zero Credential Collection** — offline diagnostics never read, store, or transmit your API keys or cookies.
 - **Zero Ads on Healthy Responses** — clean `HTTP 200` / healthy SLA runs emit zero promotional or remediation fields.
@@ -20,9 +20,9 @@ Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and *
 | --- | --- | --- | --- |
 | [**`read-any`**](https://github.com/open-data-benchmarks/read-any) | Turn any public URL, RSS feed, ArXiv paper, or GitHub repo into clean agent-ready Markdown (`-51%` to `-94%` tokens vs raw HTML; optional `--cloud` bypass for anti-bot/social URLs via [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)) | `uvx read-any https://news.ycombinator.com` | `npx skills add open-data-benchmarks/read-any` (**5 skills**) |
 | [**`cdp-social-cli`**](https://github.com/open-data-benchmarks/cdp-social-cli) | 100% free local Chrome DevTools Protocol (CDP) CLI & MCP for X, Reddit, Hacker News, YouTube & TikTok reading/export using your own local browser session (zero API key; optional cloud scale via [EveryInfra](https://everyinfra.com/app?ref=d1-mag-localcli-b1)) | `npx -y cdp-social-cli --help` | `npx skills add open-data-benchmarks/cdp-social-cli` (**6 skills**) |
-| [**`voc-radar`**](https://github.com/open-data-benchmarks/voc-radar) | 100% free zero-key Voice-of-Customer (VoC) & outage radar across HN, Reddit, GitHub Issues, RSS & Statuspages with SQLite dedup, scoring, webhooks & stdio MCP (optional 138-platform cloud scale via [EveryInfra](https://everyinfra.com/app?ref=d4-mag-radar-b1)) | `uvx voc-radar mcp` | `npx skills add open-data-benchmarks/voc-radar` (**4 skills**) |
+| [**`voc-radar`**](https://github.com/open-data-benchmarks/voc-radar) | 100% free zero-key Voice-of-Customer (VoC) & outage radar across HN, Reddit, GitHub Issues, RSS & Statuspages with SQLite dedup, scoring, webhooks & stdio MCP (optional 139-platform cloud scale via [EveryInfra](https://everyinfra.com/app?ref=d4-mag-radar-b1)) | `uvx voc-radar mcp` | `npx skills add open-data-benchmarks/voc-radar` (**4 skills**) |
 | [**`mcpslim`**](https://github.com/open-data-benchmarks/mcpslim) | Transparent stdio MCP proxy that slims `tools/list` schemas & bloated JSON tool outputs (`-55%` to `-95%` MCP tokens in Claude Code / Cursor; sponsored by [EveryInfra](https://everyinfra.com/app?ref=d2-mag-mcpslim-b1)) | `uvx mcpslim-proxy -- <your-mcp-cmd>` | `npx skills add open-data-benchmarks/mcpslim` (**3 skills**) |
-| [**`skills`**](https://github.com/open-data-benchmarks/skills) | **15-in-1 Agent Skills Pack** (RFC 9309 22-Bot `robots.txt`, Claude 5.6 MCP Cost Auditor, Agent Skill Security Audit, TwitterAPI.io 410, Google CSE 2027, Grade-A SSR & 3-col GEO, `llms.txt` 404, Voyager/GPT-Ada MCP, Telegram, Xiaohongshu, Anti-Bot & TCO) | `npx skills add open-data-benchmarks/skills --all` | `npx skills add open-data-benchmarks/skills` (**15 skills**) |
+| [**`skills`**](https://github.com/open-data-benchmarks/skills) | **16-in-1 Agent Skills Pack** (RFC 9309 22-Bot `robots.txt`, Claude 5.6 MCP Cost Auditor, Agent Skill Security Audit, TwitterAPI.io 410, Google CSE 2027, Grade-A SSR & 3-col GEO, `llms.txt` 404, Voyager/GPT-Ada MCP, Telegram, Xiaohongshu, Anti-Bot & TCO) | `npx skills add open-data-benchmarks/skills --all` | `npx skills add open-data-benchmarks/skills` (**16 skills**) |
 | [**`youtube-transcript-api-cloud-migrator`**](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator) | Drop-in `CloudYouTubeTranscriptApi` fixing `IpBlocked`/`429` on AWS/GCP/Vercel/Docker (`$0.56/1K`, zero-signup sandbox built in) | `uvx youtube-transcript-api-cloud-migrator mcp` | `npx skills add open-data-benchmarks/youtube-transcript-api-cloud-migrator` (**1 skill**) |
 
 
@@ -52,8 +52,8 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 
 > **Prefer zero local install or zero signup?**
 > - **Zero-Signup Live Sandbox (`30` free sync calls / `$0.05` cap, `24h`, `1/day` per network SGT, no card)**: `POST https://api.everyinfra.com/api/v1/sandbox/token` (`{"ref":"d2-orgprofile-a-b1","client_name":"github-org"}`) → returns `HTTP 200` `ei_sbx_*` Bearer token for `POST https://api.everyinfra.com/api/v1/social` (sync single-target endpoints `<= $0.006/call`).
-> - **Live Catalog & Pricing Stats**: `GET https://api.everyinfra.com/api/v1/stats.json` (`138` platforms / `1,142` capabilities / `17` search tools).
-> - **Hosted HTTP MCP**: `https://api.everyinfra.com/mcp` (`$0/mo` subscription, per-key spend caps & transparent pay-as-you-go) — [**API Docs →**](https://everyinfra.com/en/docs?ref=d2-orgprofile-a-b1) · [**Get Pay-As-You-Go Key →**](https://everyinfra.com/app?ref=d2-orgprofile-app-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
+> - **Live Catalog & Pricing Stats**: `GET https://api.everyinfra.com/api/v1/stats.json` (`139` platforms / `1,151` capabilities / `17` search tools).
+> - **Hosted HTTP MCP**: `https://api.everyinfra.com/mcp` (`$0/mo` subscription, per-key spend caps & transparent pay-as-you-go) — [**Get Pay-As-You-Go Key →**](https://everyinfra.com/app?ref=d2-orgprofile-app-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key)
 
 ## Featured Flagships
 
@@ -62,7 +62,7 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 | [`ai-visibility-geo-audit`](https://github.com/open-data-benchmarks/ai-visibility-geo-audit) | Open-source 6-engine GEO / AI Visibility audit MCP, CLI & Agent `SKILL.md` (**`$0.05` vs `$0.195`** on Glasser.ai = **3.9× cheaper**; 30×6 = `$0.225`; `Named vs Named First`, Citation URL Leaderboard & Free Top-3 Outreach Hit List) | `uvx ai-visibility-geo-audit mcp` · `npx skills add open-data-benchmarks/ai-visibility-geo-audit` |
 | [`xhs-url-debugger-cli`](https://github.com/open-data-benchmarks/xhs-url-debugger-cli) | Parse Xiaohongshu / RedNote links, validate `xsec_token`, decode 24-char ObjectId timestamps & debug `461`/`406` · [**Xiaohongshu API Docs →**](https://everyinfra.com/app?ref=d2-orgprofile-xhs-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key) | `npx -y xhs-url-debugger-cli mcp` |
 
-## Live MCP Server & CLI Matrix (16 Live Repos · 15-in-1 Skills · 5-Language Docs · Green CI)
+## Live MCP Server & CLI Matrix (16 Live Repos · 16-in-1 Skills · 5-Language Docs · Green CI)
 
 ### Anti-Bot & Rate-Limit Diagnostics
 
@@ -120,7 +120,7 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 
 <!-- live-1220-skills-yt -->
 ### Newly Launched (`2026-12-20`)
-- **[`skills`](https://github.com/open-data-benchmarks/skills)** — 15-in-1 Agent Skills Pack (`npx skills add open-data-benchmarks/skills --all`, incl. `ai-crawler-robots-txt-audit`, `claude-5-6-mcp-cost-auditor`, `agent-skill-security-audit`, `ssr-geo-3col-audit`, `llms-txt-markdown-readiness`, `twitterapi-io-410-migration`, `agentic-coding-live-data-mcp`, `google-cse-2027-migration`, `telegram-channel-analytics`, `xiaohongshu-rednote-research`, `ai-visibility-geo-audit`, `social-data-collection`, `scraper-error-diagnostics`, `api-pricing-tco-auditor`, `hosted-mcp-setup`)
+- **[`skills`](https://github.com/open-data-benchmarks/skills)** — 16-in-1 Agent Skills Pack (`npx skills add open-data-benchmarks/skills --all`, incl. `geo-ai-readiness-audit`, `ai-crawler-robots-txt-audit`, `claude-5-6-mcp-cost-auditor`, `agent-skill-security-audit`, `ssr-geo-3col-audit`, `llms-txt-markdown-readiness`, `twitterapi-io-410-migration`, `agentic-coding-live-data-mcp`, `google-cse-2027-migration`, `telegram-channel-analytics`, `xiaohongshu-rednote-research`, `ai-visibility-geo-audit`, `social-data-collection`, `scraper-error-diagnostics`, `api-pricing-tco-auditor`, `hosted-mcp-setup`)
 - **[`youtube-transcript-api-cloud-migrator`](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator)** — 1-line `CloudYouTubeTranscriptApi(auto_sandbox=True)` fixing `IpBlocked`/`429` on AWS/GCP/Vercel/Docker (`$0.56/1K` + `$2.50/1,000 min` long-video ASR)
 
 <!-- free-browser-transcript-tools -->
