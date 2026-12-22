@@ -4,7 +4,7 @@
 [![Xiaohongshu / RedNote Structured API](https://img.shields.io/badge/Xiaohongshu_API-Structured_%C2%B7_No_Token_Breakage-FF2442?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-xhs-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key)
 [![6-Engine AI Visibility Audit](https://img.shields.io/badge/AI_Visibility_Audit-%240.05_vs_%240.195-38BDF8?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-aivis-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-aivis-key)
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — 139 platforms / 1,151 capabilities via unified REST & Hosted HTTP MCP.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — 145 platforms / 1,269 data capabilities / 17 AI search tools via unified REST & Hosted HTTP MCP.
 
 Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and **Agent Skills (`npx skills add`)** for developers and AI agents auditing AI visibility, debugging Xiaohongshu / TikTok / Instagram / SERP API errors, and comparing scraping API unit economics in **USD**.
 
@@ -133,3 +133,18 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 - [YouTube & TikTok Transcript Debugger](https://huggingface.co/spaces/odb-curator/youtube-tiktok-transcript-debugger) — Diagnose cloud IP bans and generate drop-in transcript API / MCP configs.
 - [Xiaohongshu & Pinduoduo API Playground](https://huggingface.co/spaces/odb-curator/xiaohongshu-pinduoduo-api-playground) — Inspect `xsec_token`, HTTP 461 errors, and all 21 XHS / 15 PDD sync endpoints.
 - [Scraping API TCO & Cost Calculator](https://huggingface.co/spaces/odb-curator/scraping-api-tco-latency-bench) — Interactive monthly USD cost breakdown vs proxy pools & compute-unit scrapers.
+
+<!-- d2-g1-benchmarks-2026-12-23:start -->
+## 2026 Empirical Benchmarks & Migration Guides
+
+Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 94 Search & SEO capabilities in `/market/search-seo` · 17 standalone AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-orgprofile-g1-b2)):
+
+- [Claude Code MCP Context Bloat: `mcpslim` vs. 10-Tool MCP Benchmark](https://everyinfra.com/en/blog/claude-code-mcp-context-bloat-mcpslim-vs-10-tool-mcp?ref=d2-orgprofile-g1-b2)
+- [AI Search Citations Across 6 Engines: 100-Prompt Empirical Study](https://everyinfra.com/en/blog/ai-search-citations-6-engines-100-prompts-study?ref=d2-orgprofile-g1-b2)
+- [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-orgprofile-g1-b2)
+- [Crawlee Python 403 & Proxy Session Rotation Alternative](https://everyinfra.com/en/blog/crawlee-python-403-proxy-session-alternative?ref=d2-orgprofile-g1-b2)
+- [twscrape Twitter/X API Alternative & Rate-Limit Failover Guide](https://everyinfra.com/en/blog/twscrape-twitter-x-api-alternative?ref=d2-orgprofile-g1-b2)
+- [Xiaohongshu (RedNote) API Pricing & `xsec_token` Alternative Guide](https://everyinfra.com/en/blog/rnote-xiaohongshu-api-pricing-alternative?ref=d2-orgprofile-g1-b2)
+- [SerpApi Google AI Overview Pricing & Migration Guide (2026)](https://everyinfra.com/en/blog/serpapi-google-ai-overview-pricing-migration?ref=d2-orgprofile-g1-b2)
+- [Profound AI, Peec & Otterly Alternatives for API Monitoring](https://everyinfra.com/en/blog/profound-ai-peec-otterly-alternatives-api-monitoring?ref=d2-orgprofile-g1-b2)
+<!-- d2-g1-benchmarks-2026-12-23:end -->
