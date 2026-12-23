@@ -1,10 +1,11 @@
 # Open Data Benchmarks — Neutral Scraping Diagnostics, GEO Auditors & MCP Tools
 
+[![No-Signup API Key (From $10 USD · Instant)](https://img.shields.io/badge/No--Signup_API_Key-From_%2410_%C2%B7_Instant-10B981?style=for-the-badge)](https://everyinfra.com/en/prepaid?ref=d2-pf-profile-b1)
 [![Get API Key ($0/mo Floor · Pay as You Go)](https://img.shields.io/badge/Get_API_Key-%240%2Fmo_%C2%B7_Pay_As_You_Go-2EA043?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-app-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-btn-get-key&ui_locales=en)
 [![Xiaohongshu / RedNote Structured API](https://img.shields.io/badge/Xiaohongshu_API-Structured_%C2%B7_No_Token_Breakage-FF2442?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-xhs-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-xhs-key&ui_locales=en)
 [![6-Engine AI Visibility Audit](https://img.shields.io/badge/AI_Visibility_Audit-%240.05_vs_%240.195-38BDF8?style=for-the-badge)](https://everyinfra.com/app?ref=d2-orgprofile-aivis-b1&utm_source=github&utm_medium=org-profile&utm_campaign=d2-aivis-key&ui_locales=en)
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — 156 platforms / 1,595 data capabilities / 17 AI search tools via unified REST & Hosted HTTP MCP.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — 156 platforms / 1,595 data capabilities / 17 AI search tools via unified REST & Hosted HTTP MCP (instant no-signup key from `$10` at [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-profile-b1) · agent spec [`auth.md`](https://everyinfra.com/auth.md) · or sign-in [`/app`](https://everyinfra.com/app?ref=d2-orgprofile-app-b1&ui_locales=en)).
 
 Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and **Agent Skills (`npx skills add`)** for developers and AI agents auditing AI visibility, debugging Xiaohongshu / TikTok / Instagram / SERP API errors, and comparing scraping API unit economics in **USD**.
 
