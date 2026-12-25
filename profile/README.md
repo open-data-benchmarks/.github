@@ -19,6 +19,8 @@ Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and *
 
 | Tool | What It Solves | Quick Start | Agent Skills (`skills.sh`) |
 | --- | --- | --- | --- |
+| [`tube2md`](https://github.com/open-data-benchmarks/tube2md) | Zero-dep YouTube VTT/SRT → clean Markdown & timestamped chapters CLI/MCP (`5 skills`) |
+| [`clippack`](https://github.com/open-data-benchmarks/clippack) | Zero-dep 1M-context video/Bilibili/YouTube transcript packer CLI/MCP (`5 skills`) |
 | [**`firecrawl-v1-shim`**](https://github.com/open-data-benchmarks/firecrawl-v1-shim) | 100% free local Firecrawl v1 HTTP 410 compatibility proxy (`/v1/scrape`, `/v1/map`, `/v1/search`, `/v1/crawl`), CLI & MCP server (optional cloud JSON via [EveryInfra](https://everyinfra.com/en/prepaid?ref=d2-pf-fcshim-b1)) | `npx -y github:open-data-benchmarks/firecrawl-v1-shim` | `npx skills add open-data-benchmarks/firecrawl-v1-shim` (**6 skills**) |
 | [**`pytrendfix`**](https://github.com/open-data-benchmarks/pytrendfix) | Zero-dependency archived `pytrends` (HTTP 429) codebase migrator & Google Trends multi-batch calibration anchor stitcher (optional live `google_trends` API via [EveryInfra](https://everyinfra.com/en/prepaid?ref=d2-pf-pytrends-b1)) | `uvx pytrendfix calibrate --demo` | `npx skills add open-data-benchmarks/pytrendfix` (**5 skills**) |
 | [**`skillchk`**](https://github.com/open-data-benchmarks/skillchk) | 100% offline Agent Skill security scanner (`LeaderboardCoup` 8-IoC detector + pure declarative `self-verify` + SARIF 2.1.0 CI gate; zero API key; optional stateless Hosted HTTP MCP via [EveryInfra](https://everyinfra.com/app?ref=d2-skillsec-a&ui_locales=en)) | `uvx skillchk scan ~/.claude/skills` | `npx skills add open-data-benchmarks/skillchk` (**5 skills**) |
@@ -153,5 +155,3 @@ Verified against EveryInfra's live catalog (**150+ platforms / 1,600+ APIs · 94
 - [Profound AI, Peec & Otterly Alternatives for API Monitoring](https://everyinfra.com/en/blog/profound-ai-peec-otterly-alternatives-api-monitoring?ref=d2-orgprofile-g1-b2)
 <!-- d2-g1-benchmarks-2026-12-23:end -->
 
-| [](https://github.com/open-data-benchmarks/tube2md) | Zero-dep YouTube VTT/SRT → clean Markdown & timestamped chapters CLI/MCP () |
-| [](https://github.com/open-data-benchmarks/clippack) | Zero-dep 1M-context video/Bilibili/YouTube transcript packer CLI/MCP () |
