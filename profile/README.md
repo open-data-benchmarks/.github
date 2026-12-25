@@ -152,3 +152,6 @@ Verified against EveryInfra's live catalog (**150+ platforms / 1,600+ APIs · 94
 - [SerpApi Google AI Overview Pricing & Migration Guide (2026)](https://everyinfra.com/en/blog/serpapi-google-ai-overview-pricing-migration?ref=d2-orgprofile-g1-b2)
 - [Profound AI, Peec & Otterly Alternatives for API Monitoring](https://everyinfra.com/en/blog/profound-ai-peec-otterly-alternatives-api-monitoring?ref=d2-orgprofile-g1-b2)
 <!-- d2-g1-benchmarks-2026-12-23:end -->
+
+| [](https://github.com/open-data-benchmarks/tube2md) | Zero-dep YouTube VTT/SRT → clean Markdown & timestamped chapters CLI/MCP () |
+| [](https://github.com/open-data-benchmarks/clippack) | Zero-dep 1M-context video/Bilibili/YouTube transcript packer CLI/MCP () |
