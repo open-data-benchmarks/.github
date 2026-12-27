@@ -19,6 +19,7 @@ Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and *
 
 | Tool | What It Solves | Quick Start | Agent Skills (`skills.sh`) |
 | --- | --- | --- | --- |
+| [**`x410fix`**](https://github.com/open-data-benchmarks/x410fix) | Zero-dep offline `kaitoeasyapi` & `api.twitterapi.io` HTTP 410 scanner, endpoint migrator & MCP (`5 skills`) | `npx -y github:open-data-benchmarks/x410fix` | `npx skills add open-data-benchmarks/x410fix` (**5 skills**) |
 | [**`cseshift`**](https://github.com/open-data-benchmarks/cseshift) | Zero-dep offline Google Custom Search JSON API (`2027-01-01` shutdown) scanner, param migrator & MCP (`5 skills`) | `npx -y github:open-data-benchmarks/cseshift` | `npx skills add open-data-benchmarks/cseshift` (**5 skills**) |
 | [**`extshift`**](https://github.com/open-data-benchmarks/extshift) | Zero-dep offline Firecrawl `/v1/extract` (`HTTP 410`) JSON Schema flattener, migrator & MCP (`5 skills`) | `npx -y github:open-data-benchmarks/extshift` | `npx skills add open-data-benchmarks/extshift` (**5 skills**) |
 | [`tube2md`](https://github.com/open-data-benchmarks/tube2md) | Zero-dep YouTube VTT/SRT → clean Markdown & timestamped chapters CLI/MCP (`5 skills`) |
