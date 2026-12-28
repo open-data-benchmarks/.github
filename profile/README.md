@@ -5,7 +5,7 @@
 [![Xiaohongshu / RedNote Structured API](https://img.shields.io/badge/Xiaohongshu_API-Structured_%C2%B7_No_Token_Breakage-FF2442?style=for-the-badge)](https://everyinfra.com/en/mcp-server?ref=d2-profile-mcp-1227)
 [![6-Engine AI Visibility Audit](https://img.shields.io/badge/AI_Visibility_Audit-From_%240.00125_per_Answer-38BDF8?style=for-the-badge)](https://everyinfra.com/en/mcp-server?ref=d2-profile-mcp-1227)
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps, Failed synchronous calls are not charged)** — 176 platforms / 1,820 data capabilities (`Data APIs 156/1,751 + SEO / GEO 69`) + 17 AI search tools via unified REST & Hosted HTTP MCP (instant no-signup key from `$10` at [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-profile-b1) · agent spec [`auth.md`](https://everyinfra.com/auth.md) · or sign-in [`/app`](https://everyinfra.com/en/mcp-server?ref=d2-profile-mcp-1227)).
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps, Failed synchronous calls are not charged)** — 176 platforms / 1,826 data capabilities (`Data APIs 156/1,757 + SEO / GEO 69`) + 17 AI search tools via unified REST & Hosted HTTP MCP (instant no-signup key from `$10` at [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-profile-b1) · agent spec [`auth.md`](https://everyinfra.com/auth.md) · or sign-in [`/app`](https://everyinfra.com/en/mcp-server?ref=d2-profile-mcp-1227)).
 
 Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and **Agent Skills (`npx skills add`)** for developers and AI agents auditing AI visibility, debugging Xiaohongshu / TikTok / Instagram / SERP API errors, and comparing scraping API unit economics in **USD**.
 
@@ -19,6 +19,7 @@ Zero-dependency, read-only **Model Context Protocol (MCP)** servers, CLIs, and *
 
 | Tool | What It Solves | Quick Start | Agent Skills (`skills.sh`) |
 | --- | --- | --- | --- |
+| [**`scrape-migrator`**](https://github.com/open-data-benchmarks/scrape-migrator) | Zero-dep 6-lang Apify / SerpApi / Outscraper 1-click code migrator & MCP (`5 skills`) | `npx -y github:open-data-benchmarks/scrape-migrator` | `npx skills add open-data-benchmarks/scrape-migrator` (**5 skills**) |
 | [**`x410fix`**](https://github.com/open-data-benchmarks/x410fix) | Zero-dep offline `kaitoeasyapi` & `api.twitterapi.io` HTTP 410 scanner, endpoint migrator & MCP (`5 skills`) | `npx -y github:open-data-benchmarks/x410fix` | `npx skills add open-data-benchmarks/x410fix` (**5 skills**) |
 | [**`cseshift`**](https://github.com/open-data-benchmarks/cseshift) | Zero-dep offline Google Custom Search JSON API (`2027-01-01` shutdown) scanner, param migrator & MCP (`5 skills`) | `npx -y github:open-data-benchmarks/cseshift` | `npx skills add open-data-benchmarks/cseshift` (**5 skills**) |
 | [**`extshift`**](https://github.com/open-data-benchmarks/extshift) | Zero-dep offline Firecrawl `/v1/extract` (`HTTP 410`) JSON Schema flattener, migrator & MCP (`5 skills`) | `npx -y github:open-data-benchmarks/extshift` | `npx skills add open-data-benchmarks/extshift` (**5 skills**) |
@@ -61,7 +62,7 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 
 > **Prefer zero local install or zero signup?**
 > - **Zero-Signup Live Sandbox (`30` free sync calls / `$0.00125/answer` cap, `24h`, `1/day` per network SGT, no card)**: `POST https://api.everyinfra.com/api/v1/sandbox/token` (`{"ref":"d2-orgprofile-a-b1","client_name":"github-org"}`) → returns `HTTP 200` `ei_sbx_*` Bearer token for `POST https://api.everyinfra.com/api/v1/social` (sync single-target endpoints `<= $0.006/call`).
-> - **Live Catalog & Pricing Stats**: `GET https://api.everyinfra.com/api/v1/stats.json` (`176` platforms / `1,820` capabilities (`Data APIs 156/1,751 + SEO / GEO 69`) + `17` AI search tools).
+> - **Live Catalog & Pricing Stats**: `GET https://api.everyinfra.com/api/v1/stats.json` (`176` platforms / `1,826` capabilities (`Data APIs 156/1,757 + SEO / GEO 69`) + `17` AI search tools).
 > - **Hosted HTTP MCP**: `https://api.everyinfra.com/mcp` (`$0/mo` subscription, per-key spend caps & transparent pay-as-you-go) — [**Get Pay-As-You-Go Key →**](https://everyinfra.com/en/mcp-server?ref=d2-profile-mcp-1227)
 
 ## Featured Flagships
@@ -146,7 +147,7 @@ codex mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## 2026 Empirical Benchmarks & Migration Guides
 
-Verified against EveryInfra's live catalog (**176 platforms / 1,820 data capabilities (`Data APIs 156/1,751 + SEO / GEO 69`) · 17 standalone AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/mcp-server?ref=d2-profile-mcp-1227)):
+Verified against EveryInfra's live catalog (**176 platforms / 1,826 data capabilities (`Data APIs 156/1,757 + SEO / GEO 69`) · 17 standalone AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/mcp-server?ref=d2-profile-mcp-1227)):
 
 - [Claude Code MCP Context Bloat: `mcpslim` vs. 10-Tool MCP Benchmark](https://everyinfra.com/en/blog/claude-code-mcp-context-bloat-mcpslim-vs-10-tool-mcp?ref=d2-orgprofile-g1-b2)
 - [AI Search Citations Across 6 Engines: 100-Prompt Empirical Study](https://everyinfra.com/en/blog/ai-search-citations-6-engines-100-prompts-study?ref=d2-orgprofile-g1-b2)
