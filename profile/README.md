@@ -160,4 +160,5 @@ Verified against EveryInfra's live catalog (**183 platforms / 1,872 data capabil
 <!-- d2-g1-benchmarks-2026-12-23:end -->
 
 
+| [`pinduoduo-product-review-mcp`](https://github.com/open-data-benchmarks/pinduoduo-product-review-mcp) | Offline Pinduoduo `goods_id` parser, multi-SKU group-buy analyzer, review defect extractor & MCP | `uvx pinduoduo-product-review-mcp` |
 | [`xiaohongshu-rednote-mcp-cli`](https://github.com/open-data-benchmarks/xiaohongshu-rednote-mcp-cli) | Offline Xiaohongshu (RedNote) note search planner, comment flattener, Pugongying CPE filter & MCP | `uvx xiaohongshu-rednote-mcp-cli` |
